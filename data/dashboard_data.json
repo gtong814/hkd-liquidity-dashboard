@@ -1,0 +1,1625 @@
+{
+  "updated_at_hkt": "2026-11-28 22:19:35 HKT",
+  "records": [
+    {
+      "date": "2026-03-10",
+      "closing_balance": 53838.0,
+      "forecast_t1": 53854.0,
+      "hibor_1m": 2.02083,
+      "hibor_on": 1.22,
+      "usd_hkd": null,
+      "twi": null
+    },
+    {
+      "date": "2026-03-11",
+      "closing_balance": 53874.0,
+      "forecast_t1": 53854.0,
+      "hibor_1m": 2.02982,
+      "hibor_on": 1.4,
+      "usd_hkd": null,
+      "twi": null
+    },
+    {
+      "date": "2026-03-12",
+      "closing_balance": 53854.0,
+      "forecast_t1": 53854.0,
+      "hibor_1m": 2.02982,
+      "hibor_on": 1.45,
+      "usd_hkd": null,
+      "twi": null
+    },
+    {
+      "date": "2026-03-13",
+      "closing_balance": 53854.0,
+      "forecast_t1": 53854.0,
+      "hibor_1m": 2.07583,
+      "hibor_on": 1.43,
+      "usd_hkd": null,
+      "twi": null
+    },
+    {
+      "date": "2026-03-16",
+      "closing_balance": 53854.0,
+      "forecast_t1": 53854.0,
+      "hibor_1m": 2.05637,
+      "hibor_on": 1.38,
+      "usd_hkd": null,
+      "twi": null
+    },
+    {
+      "date": "2026-03-17",
+      "closing_balance": 55905.0,
+      "forecast_t1": 53770.0,
+      "hibor_1m": 2.08173,
+      "hibor_on": 1.28,
+      "usd_hkd": null,
+      "twi": null
+    },
+    {
+      "date": "2026-03-18",
+      "closing_balance": 53770.0,
+      "forecast_t1": 53770.0,
+      "hibor_1m": 2.07298,
+      "hibor_on": 1.12,
+      "usd_hkd": null,
+      "twi": null
+    },
+    {
+      "date": "2026-03-19",
+      "closing_balance": 53770.0,
+      "forecast_t1": 53770.0,
+      "hibor_1m": 2.05446,
+      "hibor_on": 1.1,
+      "usd_hkd": null,
+      "twi": null
+    },
+    {
+      "date": "2026-03-20",
+      "closing_balance": 53770.0,
+      "forecast_t1": 53770.0,
+      "hibor_1m": 2.02375,
+      "hibor_on": 1.17,
+      "usd_hkd": null,
+      "twi": null
+    },
+    {
+      "date": "2026-03-23",
+      "closing_balance": 53770.0,
+      "forecast_t1": 53770.0,
+      "hibor_1m": 1.95107,
+      "hibor_on": 1.14,
+      "usd_hkd": null,
+      "twi": null
+    },
+    {
+      "date": "2026-03-24",
+      "closing_balance": 53770.0,
+      "forecast_t1": 53773.0,
+      "hibor_1m": 1.95,
+      "hibor_on": 1.37,
+      "usd_hkd": 7.838,
+      "twi": 101.9
+    },
+    {
+      "date": "2026-03-25",
+      "closing_balance": 53773.0,
+      "forecast_t1": 53773.0,
+      "hibor_1m": 2.12548,
+      "hibor_on": 1.83,
+      "usd_hkd": 7.825,
+      "twi": 102.2
+    },
+    {
+      "date": "2026-03-26",
+      "closing_balance": 53773.0,
+      "forecast_t1": 53773.0,
+      "hibor_1m": 2.41316,
+      "hibor_on": 2.28,
+      "usd_hkd": 7.816,
+      "twi": 102.4
+    },
+    {
+      "date": "2026-03-27",
+      "closing_balance": 53773.0,
+      "forecast_t1": 53773.0,
+      "hibor_1m": 2.44786,
+      "hibor_on": 2.38,
+      "usd_hkd": 7.834,
+      "twi": 102.4
+    },
+    {
+      "date": "2026-03-30",
+      "closing_balance": 53773.0,
+      "forecast_t1": 53773.0,
+      "hibor_1m": 2.28292,
+      "hibor_on": 2.13,
+      "usd_hkd": 7.835,
+      "twi": 102.4
+    },
+    {
+      "date": "2026-03-31",
+      "closing_balance": 53773.0,
+      "forecast_t1": 53851.0,
+      "hibor_1m": 2.23506,
+      "hibor_on": 2.66,
+      "usd_hkd": 7.839,
+      "twi": 102.4
+    },
+    {
+      "date": "2026-04-01",
+      "closing_balance": 53851.0,
+      "forecast_t1": 53851.0,
+      "hibor_1m": 1.97655,
+      "hibor_on": 1.55,
+      "usd_hkd": 7.838,
+      "twi": 101.8
+    },
+    {
+      "date": "2026-04-02",
+      "closing_balance": 53851.0,
+      "forecast_t1": 53942.0,
+      "hibor_1m": 1.98601,
+      "hibor_on": 1.88,
+      "usd_hkd": 7.838,
+      "twi": 102.1
+    },
+    {
+      "date": "2026-04-08",
+      "closing_balance": 53942.0,
+      "forecast_t1": 53942.0,
+      "hibor_1m": 2.07798,
+      "hibor_on": 2.08,
+      "usd_hkd": 7.830500000000001,
+      "twi": 101.2
+    },
+    {
+      "date": "2026-04-09",
+      "closing_balance": 53942.0,
+      "forecast_t1": 53942.0,
+      "hibor_1m": 2.32321,
+      "hibor_on": 2.33,
+      "usd_hkd": 7.835,
+      "twi": 101.3
+    },
+    {
+      "date": "2026-04-10",
+      "closing_balance": 53942.0,
+      "forecast_t1": 53942.0,
+      "hibor_1m": 2.24024,
+      "hibor_on": 2.39,
+      "usd_hkd": 7.834,
+      "twi": 101.4
+    },
+    {
+      "date": "2026-04-13",
+      "closing_balance": 54440.0,
+      "forecast_t1": 53942.0,
+      "hibor_1m": 2.23244,
+      "hibor_on": 2.36,
+      "usd_hkd": 7.833,
+      "twi": 101.4
+    },
+    {
+      "date": "2026-04-14",
+      "closing_balance": 53942.0,
+      "forecast_t1": 53904.0,
+      "hibor_1m": 2.30976,
+      "hibor_on": 2.28,
+      "usd_hkd": 7.835,
+      "twi": 101.1
+    },
+    {
+      "date": "2026-04-15",
+      "closing_balance": 53904.0,
+      "forecast_t1": 53904.0,
+      "hibor_1m": 2.29649,
+      "hibor_on": 2.04,
+      "usd_hkd": 7.838,
+      "twi": 101.0
+    },
+    {
+      "date": "2026-04-16",
+      "closing_balance": 53904.0,
+      "forecast_t1": 53904.0,
+      "hibor_1m": 2.34571,
+      "hibor_on": 2.58,
+      "usd_hkd": 7.83,
+      "twi": 101.1
+    },
+    {
+      "date": "2026-04-17",
+      "closing_balance": 53904.0,
+      "forecast_t1": 53904.0,
+      "hibor_1m": 2.55143,
+      "hibor_on": 3.1,
+      "usd_hkd": 7.827999999999999,
+      "twi": 101.3
+    },
+    {
+      "date": "2026-04-20",
+      "closing_balance": 53904.0,
+      "forecast_t1": 53904.0,
+      "hibor_1m": 2.43577,
+      "hibor_on": 2.45,
+      "usd_hkd": 7.833,
+      "twi": 101.1
+    },
+    {
+      "date": "2026-04-21",
+      "closing_balance": 53904.0,
+      "forecast_t1": 53828.0,
+      "hibor_1m": 2.44286,
+      "hibor_on": 2.38,
+      "usd_hkd": 7.832,
+      "twi": 101.1
+    },
+    {
+      "date": "2026-04-22",
+      "closing_balance": 53828.0,
+      "forecast_t1": 53828.0,
+      "hibor_1m": 2.47631,
+      "hibor_on": 2.22,
+      "usd_hkd": 7.832,
+      "twi": 101.2
+    },
+    {
+      "date": "2026-04-23",
+      "closing_balance": 53828.0,
+      "forecast_t1": 53828.0,
+      "hibor_1m": 2.48577,
+      "hibor_on": 2.27,
+      "usd_hkd": 7.833,
+      "twi": 101.4
+    },
+    {
+      "date": "2026-04-24",
+      "closing_balance": 53828.0,
+      "forecast_t1": 53828.0,
+      "hibor_1m": 2.48815,
+      "hibor_on": 2.11,
+      "usd_hkd": 7.837,
+      "twi": 101.5
+    },
+    {
+      "date": "2026-04-27",
+      "closing_balance": 53828.0,
+      "forecast_t1": 53828.0,
+      "hibor_1m": 2.45732,
+      "hibor_on": 2.16,
+      "usd_hkd": 7.838,
+      "twi": 101.2
+    },
+    {
+      "date": "2026-04-28",
+      "closing_balance": 53908.0,
+      "forecast_t1": 53862.0,
+      "hibor_1m": 2.43667,
+      "hibor_on": 2.08,
+      "usd_hkd": 7.837,
+      "twi": 101.4
+    },
+    {
+      "date": "2026-04-29",
+      "closing_balance": 53862.0,
+      "forecast_t1": 53862.0,
+      "hibor_1m": 2.43387,
+      "hibor_on": 2.15,
+      "usd_hkd": 7.838,
+      "twi": 101.4
+    },
+    {
+      "date": "2026-04-30",
+      "closing_balance": 53862.0,
+      "forecast_t1": 53862.0,
+      "hibor_1m": 2.44238,
+      "hibor_on": 2.78,
+      "usd_hkd": 7.836,
+      "twi": 101.6
+    },
+    {
+      "date": "2026-05-04",
+      "closing_balance": 53862.0,
+      "forecast_t1": 53862.0,
+      "hibor_1m": 2.4431,
+      "hibor_on": 2.48,
+      "usd_hkd": 7.834,
+      "twi": 101.1
+    },
+    {
+      "date": "2026-05-05",
+      "closing_balance": 53862.0,
+      "forecast_t1": 53980.0,
+      "hibor_1m": 2.48887,
+      "hibor_on": 2.41,
+      "usd_hkd": 7.837,
+      "twi": 101.3
+    },
+    {
+      "date": "2026-05-06",
+      "closing_balance": 53980.0,
+      "forecast_t1": 53980.0,
+      "hibor_1m": 2.47845,
+      "hibor_on": 2.33,
+      "usd_hkd": 7.837,
+      "twi": 101.0
+    },
+    {
+      "date": "2026-05-07",
+      "closing_balance": 53980.0,
+      "forecast_t1": 53980.0,
+      "hibor_1m": 2.5147,
+      "hibor_on": 2.37,
+      "usd_hkd": 7.833,
+      "twi": 100.9
+    },
+    {
+      "date": "2026-05-08",
+      "closing_balance": 53980.0,
+      "forecast_t1": 53980.0,
+      "hibor_1m": 2.61613,
+      "hibor_on": 2.57,
+      "usd_hkd": 7.83,
+      "twi": 101.0
+    },
+    {
+      "date": "2026-05-11",
+      "closing_balance": 53980.0,
+      "forecast_t1": 53980.0,
+      "hibor_1m": 2.68387,
+      "hibor_on": 2.69,
+      "usd_hkd": 7.83,
+      "twi": 100.9
+    },
+    {
+      "date": "2026-05-12",
+      "closing_balance": 53980.0,
+      "forecast_t1": 53975.0,
+      "hibor_1m": 2.7,
+      "hibor_on": 2.53,
+      "usd_hkd": 7.83,
+      "twi": 101.1
+    },
+    {
+      "date": "2026-05-13",
+      "closing_balance": 53975.0,
+      "forecast_t1": 53975.0,
+      "hibor_1m": 2.7,
+      "hibor_on": 2.49,
+      "usd_hkd": 7.8309999999999995,
+      "twi": 101.0
+    },
+    {
+      "date": "2026-05-14",
+      "closing_balance": 53975.0,
+      "forecast_t1": 53975.0,
+      "hibor_1m": 2.65518,
+      "hibor_on": 2.34,
+      "usd_hkd": 7.834,
+      "twi": 101.0
+    },
+    {
+      "date": "2026-05-15",
+      "closing_balance": 54125.0,
+      "forecast_t1": 53975.0,
+      "hibor_1m": 2.63881,
+      "hibor_on": 2.29,
+      "usd_hkd": 7.8309999999999995,
+      "twi": 101.3
+    },
+    {
+      "date": "2026-05-18",
+      "closing_balance": 53975.0,
+      "forecast_t1": 53975.0,
+      "hibor_1m": 2.62619,
+      "hibor_on": 2.23,
+      "usd_hkd": 7.8309999999999995,
+      "twi": 101.4
+    },
+    {
+      "date": "2026-05-19",
+      "closing_balance": 53978.0,
+      "forecast_t1": 53927.0,
+      "hibor_1m": 2.6,
+      "hibor_on": 2.07,
+      "usd_hkd": 7.8325,
+      "twi": 101.4
+    },
+    {
+      "date": "2026-05-20",
+      "closing_balance": 53927.0,
+      "forecast_t1": 53927.0,
+      "hibor_1m": 2.57262,
+      "hibor_on": 2.05,
+      "usd_hkd": 7.834,
+      "twi": 101.4
+    },
+    {
+      "date": "2026-05-21",
+      "closing_balance": 53927.0,
+      "forecast_t1": 53927.0,
+      "hibor_1m": 2.59268,
+      "hibor_on": 2.17,
+      "usd_hkd": 7.835,
+      "twi": 101.4
+    },
+    {
+      "date": "2026-05-22",
+      "closing_balance": 53927.0,
+      "forecast_t1": 54004.0,
+      "hibor_1m": 2.6,
+      "hibor_on": 2.11,
+      "usd_hkd": 7.837,
+      "twi": 101.3
+    },
+    {
+      "date": "2026-05-26",
+      "closing_balance": 54004.0,
+      "forecast_t1": 53997.0,
+      "hibor_1m": 2.57298,
+      "hibor_on": 2.0,
+      "usd_hkd": 7.837,
+      "twi": 101.1
+    },
+    {
+      "date": "2026-05-27",
+      "closing_balance": 53997.0,
+      "forecast_t1": 53997.0,
+      "hibor_1m": 2.6,
+      "hibor_on": 2.09,
+      "usd_hkd": 7.836,
+      "twi": 101.1
+    },
+    {
+      "date": "2026-05-28",
+      "closing_balance": 53997.0,
+      "forecast_t1": 53997.0,
+      "hibor_1m": 2.65143,
+      "hibor_on": 2.51,
+      "usd_hkd": 7.833,
+      "twi": 101.5
+    },
+    {
+      "date": "2026-05-29",
+      "closing_balance": 53997.0,
+      "forecast_t1": 53997.0,
+      "hibor_1m": 2.60923,
+      "hibor_on": 2.72,
+      "usd_hkd": 7.836,
+      "twi": 101.3
+    },
+    {
+      "date": "2026-06-01",
+      "closing_balance": 53997.0,
+      "forecast_t1": 53997.0,
+      "hibor_1m": 2.57155,
+      "hibor_on": 1.88,
+      "usd_hkd": 7.8385,
+      "twi": 101.2
+    },
+    {
+      "date": "2026-06-02",
+      "closing_balance": 53997.0,
+      "forecast_t1": 53947.0,
+      "hibor_1m": 2.58387,
+      "hibor_on": 1.89,
+      "usd_hkd": 7.839,
+      "twi": 101.2
+    },
+    {
+      "date": "2026-06-03",
+      "closing_balance": 53947.0,
+      "forecast_t1": 53947.0,
+      "hibor_1m": 2.6,
+      "hibor_on": 1.89,
+      "usd_hkd": 7.837,
+      "twi": 101.4
+    },
+    {
+      "date": "2026-06-04",
+      "closing_balance": 53947.0,
+      "forecast_t1": 53947.0,
+      "hibor_1m": 2.6403,
+      "hibor_on": 1.98,
+      "usd_hkd": 7.837,
+      "twi": 101.5
+    },
+    {
+      "date": "2026-06-05",
+      "closing_balance": 53947.0,
+      "forecast_t1": 53947.0,
+      "hibor_1m": 2.71518,
+      "hibor_on": 2.05,
+      "usd_hkd": 7.835,
+      "twi": 101.5
+    },
+    {
+      "date": "2026-06-08",
+      "closing_balance": 54867.0,
+      "forecast_t1": 53947.0,
+      "hibor_1m": 2.73673,
+      "hibor_on": 2.15,
+      "usd_hkd": 7.836,
+      "twi": 101.8
+    },
+    {
+      "date": "2026-06-09",
+      "closing_balance": 56405.0,
+      "forecast_t1": 53886.0,
+      "hibor_1m": 2.73435,
+      "hibor_on": 1.88,
+      "usd_hkd": 7.8375,
+      "twi": 101.5
+    },
+    {
+      "date": "2026-06-10",
+      "closing_balance": 53886.0,
+      "forecast_t1": 53886.0,
+      "hibor_1m": 2.67964,
+      "hibor_on": 1.79,
+      "usd_hkd": 7.837,
+      "twi": 101.6
+    },
+    {
+      "date": "2026-06-11",
+      "closing_balance": 53886.0,
+      "forecast_t1": 53886.0,
+      "hibor_1m": 2.66208,
+      "hibor_on": 1.82,
+      "usd_hkd": 7.8375,
+      "twi": 101.7
+    },
+    {
+      "date": "2026-06-12",
+      "closing_balance": 53886.0,
+      "forecast_t1": 53886.0,
+      "hibor_1m": 2.7,
+      "hibor_on": 1.97,
+      "usd_hkd": 7.837,
+      "twi": 101.5
+    },
+    {
+      "date": "2026-06-15",
+      "closing_balance": 53886.0,
+      "forecast_t1": 53886.0,
+      "hibor_1m": 2.74857,
+      "hibor_on": 2.0,
+      "usd_hkd": 7.837,
+      "twi": 101.3
+    },
+    {
+      "date": "2026-06-16",
+      "closing_balance": 53886.0,
+      "forecast_t1": 53885.0,
+      "hibor_1m": 2.85143,
+      "hibor_on": 2.45,
+      "usd_hkd": 7.834,
+      "twi": 101.4
+    },
+    {
+      "date": "2026-06-17",
+      "closing_balance": 53885.0,
+      "forecast_t1": 53885.0,
+      "hibor_1m": 2.95905,
+      "hibor_on": 2.6,
+      "usd_hkd": 7.835,
+      "twi": 101.3
+    },
+    {
+      "date": "2026-06-18",
+      "closing_balance": 53885.0,
+      "forecast_t1": 53885.0,
+      "hibor_1m": 2.94452,
+      "hibor_on": 2.4,
+      "usd_hkd": 7.8385,
+      "twi": 101.5
+    },
+    {
+      "date": "2026-06-22",
+      "closing_balance": 53885.0,
+      "forecast_t1": 53885.0,
+      "hibor_1m": 2.94381,
+      "hibor_on": 2.38,
+      "usd_hkd": 7.8405000000000005,
+      "twi": 101.8
+    },
+    {
+      "date": "2026-06-23",
+      "closing_balance": 53885.0,
+      "forecast_t1": 53981.0,
+      "hibor_1m": 2.96018,
+      "hibor_on": 2.25,
+      "usd_hkd": 7.840999999999999,
+      "twi": 101.9
+    },
+    {
+      "date": "2026-06-24",
+      "closing_balance": 53981.0,
+      "forecast_t1": 53981.0,
+      "hibor_1m": 2.9775,
+      "hibor_on": 2.26,
+      "usd_hkd": 7.842499999999999,
+      "twi": 102.1
+    },
+    {
+      "date": "2026-06-25",
+      "closing_balance": 54001.0,
+      "forecast_t1": 53981.0,
+      "hibor_1m": 2.96113,
+      "hibor_on": 2.37,
+      "usd_hkd": 7.8415,
+      "twi": 102.1
+    },
+    {
+      "date": "2026-06-26",
+      "closing_balance": 53981.0,
+      "forecast_t1": 53981.0,
+      "hibor_1m": 2.95929,
+      "hibor_on": 2.44,
+      "usd_hkd": 7.8420000000000005,
+      "twi": 102.0
+    },
+    {
+      "date": "2026-06-29",
+      "closing_balance": 53981.0,
+      "forecast_t1": 53981.0,
+      "hibor_1m": 2.94839,
+      "hibor_on": 2.53,
+      "usd_hkd": 7.843999999999999,
+      "twi": 101.9
+    },
+    {
+      "date": "2026-06-30",
+      "closing_balance": 53981.0,
+      "forecast_t1": 54157.0,
+      "hibor_1m": 2.93976,
+      "hibor_on": 3.62,
+      "usd_hkd": 7.843999999999999,
+      "twi": 101.9
+    },
+    {
+      "date": "2026-07-02",
+      "closing_balance": 54791.0,
+      "forecast_t1": 54157.0,
+      "hibor_1m": 2.7853,
+      "hibor_on": 2.41,
+      "usd_hkd": 7.846,
+      "twi": 101.9
+    },
+    {
+      "date": "2026-07-03",
+      "closing_balance": 54527.0,
+      "forecast_t1": 54157.0,
+      "hibor_1m": 2.76137,
+      "hibor_on": 2.43,
+      "usd_hkd": 7.843999999999999,
+      "twi": 101.7
+    },
+    {
+      "date": "2026-07-06",
+      "closing_balance": 54157.0,
+      "forecast_t1": 54157.0,
+      "hibor_1m": 2.7628,
+      "hibor_on": 2.46,
+      "usd_hkd": 7.843999999999999,
+      "twi": 101.9
+    },
+    {
+      "date": "2026-07-07",
+      "closing_balance": 54177.0,
+      "forecast_t1": 54027.0,
+      "hibor_1m": 2.71679,
+      "hibor_on": 2.45,
+      "usd_hkd": 7.843999999999999,
+      "twi": 101.9
+    },
+    {
+      "date": "2026-07-08",
+      "closing_balance": 56726.0,
+      "forecast_t1": 54027.0,
+      "hibor_1m": 2.69435,
+      "hibor_on": 2.5,
+      "usd_hkd": 7.840999999999999,
+      "twi": 101.9
+    },
+    {
+      "date": "2026-07-09",
+      "closing_balance": 54027.0,
+      "forecast_t1": 54027.0,
+      "hibor_1m": 2.71899,
+      "hibor_on": 2.47,
+      "usd_hkd": 7.8385,
+      "twi": 101.9
+    },
+    {
+      "date": "2026-07-10",
+      "closing_balance": 54027.0,
+      "forecast_t1": 54027.0,
+      "hibor_1m": 2.66113,
+      "hibor_on": 2.52,
+      "usd_hkd": 7.84,
+      "twi": 101.7
+    },
+    {
+      "date": "2026-07-13",
+      "closing_balance": 54027.0,
+      "forecast_t1": 54027.0,
+      "hibor_1m": 2.66042,
+      "hibor_on": 2.49,
+      "usd_hkd": 7.84,
+      "twi": 101.8
+    },
+    {
+      "date": "2026-07-14",
+      "closing_balance": 54027.0,
+      "forecast_t1": 54056.0,
+      "hibor_1m": 2.73792,
+      "hibor_on": 2.63,
+      "usd_hkd": 7.84,
+      "twi": 101.8
+    },
+    {
+      "date": "2026-07-15",
+      "closing_balance": 54056.0,
+      "forecast_t1": 54056.0,
+      "hibor_1m": 2.83,
+      "hibor_on": 2.72,
+      "usd_hkd": 7.8385,
+      "twi": 101.6
+    },
+    {
+      "date": "2026-07-16",
+      "closing_balance": 54056.0,
+      "forecast_t1": 54056.0,
+      "hibor_1m": 2.82821,
+      "hibor_on": 2.53,
+      "usd_hkd": 7.84,
+      "twi": 101.5
+    },
+    {
+      "date": "2026-07-17",
+      "closing_balance": 54056.0,
+      "forecast_t1": 54056.0,
+      "hibor_1m": 2.75,
+      "hibor_on": 2.28,
+      "usd_hkd": 7.8420000000000005,
+      "twi": 101.6
+    },
+    {
+      "date": "2026-07-20",
+      "closing_balance": 54473.0,
+      "forecast_t1": 54056.0,
+      "hibor_1m": 2.75,
+      "hibor_on": 2.28,
+      "usd_hkd": 7.8415,
+      "twi": 101.6
+    },
+    {
+      "date": "2026-07-21",
+      "closing_balance": 54056.0,
+      "forecast_t1": 53934.0,
+      "hibor_1m": 2.71548,
+      "hibor_on": 2.17,
+      "usd_hkd": 7.843,
+      "twi": 101.5
+    },
+    {
+      "date": "2026-07-22",
+      "closing_balance": 53934.0,
+      "forecast_t1": 53934.0,
+      "hibor_1m": 2.67988,
+      "hibor_on": 2.14,
+      "usd_hkd": 7.840999999999999,
+      "twi": 101.7
+    },
+    {
+      "date": "2026-07-23",
+      "closing_balance": 53934.0,
+      "forecast_t1": 53934.0,
+      "hibor_1m": 2.7147,
+      "hibor_on": 2.23,
+      "usd_hkd": 7.8420000000000005,
+      "twi": 101.6
+    },
+    {
+      "date": "2026-07-24",
+      "closing_balance": 53934.0,
+      "forecast_t1": 53934.0,
+      "hibor_1m": 2.70619,
+      "hibor_on": 2.24,
+      "usd_hkd": 7.843,
+      "twi": 101.7
+    },
+    {
+      "date": "2026-07-27",
+      "closing_balance": 53934.0,
+      "forecast_t1": 53934.0,
+      "hibor_1m": 2.72333,
+      "hibor_on": 2.2,
+      "usd_hkd": 7.843,
+      "twi": 101.6
+    },
+    {
+      "date": "2026-07-28",
+      "closing_balance": 54213.0,
+      "forecast_t1": 54108.0,
+      "hibor_1m": 2.71875,
+      "hibor_on": 2.29,
+      "usd_hkd": 7.843,
+      "twi": 101.6
+    },
+    {
+      "date": "2026-07-29",
+      "closing_balance": 54108.0,
+      "forecast_t1": 54108.0,
+      "hibor_1m": 2.69268,
+      "hibor_on": 2.28,
+      "usd_hkd": 7.843999999999999,
+      "twi": 101.6
+    },
+    {
+      "date": "2026-07-30",
+      "closing_balance": 54108.0,
+      "forecast_t1": 54108.0,
+      "hibor_1m": 2.67536,
+      "hibor_on": 2.25,
+      "usd_hkd": 7.845000000000001,
+      "twi": 101.4
+    },
+    {
+      "date": "2026-07-31",
+      "closing_balance": 54108.0,
+      "forecast_t1": 54108.0,
+      "hibor_1m": 2.67536,
+      "hibor_on": 2.32,
+      "usd_hkd": 7.8420000000000005,
+      "twi": 101.1
+    },
+    {
+      "date": "2026-08-03",
+      "closing_balance": 54108.0,
+      "forecast_t1": 54108.0,
+      "hibor_1m": 2.65589,
+      "hibor_on": 2.21,
+      "usd_hkd": 7.843999999999999,
+      "twi": 101.0
+    },
+    {
+      "date": "2026-08-04",
+      "closing_balance": 54128.0,
+      "forecast_t1": 53946.0,
+      "hibor_1m": 2.62679,
+      "hibor_on": 2.2,
+      "usd_hkd": 7.843999999999999,
+      "twi": 101.1
+    },
+    {
+      "date": "2026-08-05",
+      "closing_balance": 53946.0,
+      "forecast_t1": 53946.0,
+      "hibor_1m": 2.6275,
+      "hibor_on": 2.19,
+      "usd_hkd": 7.8445,
+      "twi": 100.9
+    },
+    {
+      "date": "2026-08-06",
+      "closing_balance": 53946.0,
+      "forecast_t1": 53946.0,
+      "hibor_1m": 2.62702,
+      "hibor_on": 2.15,
+      "usd_hkd": 7.845000000000001,
+      "twi": 101.0
+    },
+    {
+      "date": "2026-08-07",
+      "closing_balance": 54646.0,
+      "forecast_t1": 53946.0,
+      "hibor_1m": 2.61327,
+      "hibor_on": 2.09,
+      "usd_hkd": 7.846,
+      "twi": 100.9
+    },
+    {
+      "date": "2026-08-10",
+      "closing_balance": 53946.0,
+      "forecast_t1": 53946.0,
+      "hibor_1m": 2.61327,
+      "hibor_on": 2.05,
+      "usd_hkd": 7.846,
+      "twi": 100.9
+    },
+    {
+      "date": "2026-08-11",
+      "closing_balance": 53946.0,
+      "forecast_t1": 54069.0,
+      "hibor_1m": 2.61399,
+      "hibor_on": 2.03,
+      "usd_hkd": 7.8469999999999995,
+      "twi": 100.9
+    },
+    {
+      "date": "2026-08-12",
+      "closing_balance": 54069.0,
+      "forecast_t1": 54069.0,
+      "hibor_1m": 2.60619,
+      "hibor_on": 1.89,
+      "usd_hkd": 7.8485,
+      "twi": 100.9
+    },
+    {
+      "date": "2026-08-13",
+      "closing_balance": 54069.0,
+      "forecast_t1": 54069.0,
+      "hibor_1m": 2.59292,
+      "hibor_on": 1.93,
+      "usd_hkd": 7.8469999999999995,
+      "twi": 101.0
+    },
+    {
+      "date": "2026-08-14",
+      "closing_balance": 54069.0,
+      "forecast_t1": 54069.0,
+      "hibor_1m": 2.55476,
+      "hibor_on": 2.02,
+      "usd_hkd": 7.848000000000001,
+      "twi": 100.9
+    },
+    {
+      "date": "2026-08-17",
+      "closing_balance": 54069.0,
+      "forecast_t1": 54069.0,
+      "hibor_1m": 2.55476,
+      "hibor_on": 2.0,
+      "usd_hkd": 7.8469999999999995,
+      "twi": 100.8
+    },
+    {
+      "date": "2026-08-18",
+      "closing_balance": 54069.0,
+      "forecast_t1": 53968.0,
+      "hibor_1m": 2.57655,
+      "hibor_on": 2.18,
+      "usd_hkd": 7.845000000000001,
+      "twi": 100.9
+    },
+    {
+      "date": "2026-08-19",
+      "closing_balance": 53968.0,
+      "forecast_t1": 53968.0,
+      "hibor_1m": 2.62655,
+      "hibor_on": 2.45,
+      "usd_hkd": 7.845000000000001,
+      "twi": 100.8
+    },
+    {
+      "date": "2026-08-20",
+      "closing_balance": 53968.0,
+      "forecast_t1": 53968.0,
+      "hibor_1m": 2.68,
+      "hibor_on": 2.66,
+      "usd_hkd": 7.843999999999999,
+      "twi": 100.5
+    },
+    {
+      "date": "2026-08-21",
+      "closing_balance": 53968.0,
+      "forecast_t1": 54038.0,
+      "hibor_1m": 2.68577,
+      "hibor_on": 2.5,
+      "usd_hkd": 7.8420000000000005,
+      "twi": 100.5
+    },
+    {
+      "date": "2026-08-24",
+      "closing_balance": 54888.0,
+      "forecast_t1": 54049.0,
+      "hibor_1m": 2.69452,
+      "hibor_on": 2.63,
+      "usd_hkd": 7.84,
+      "twi": 100.5
+    },
+    {
+      "date": "2026-08-25",
+      "closing_balance": 54049.0,
+      "forecast_t1": 54171.0,
+      "hibor_1m": 2.78256,
+      "hibor_on": 3.0,
+      "usd_hkd": 7.839,
+      "twi": 100.6
+    },
+    {
+      "date": "2026-08-26",
+      "closing_balance": 54171.0,
+      "forecast_t1": 54182.0,
+      "hibor_1m": 2.79411,
+      "hibor_on": 2.98,
+      "usd_hkd": 7.840999999999999,
+      "twi": 100.5
+    },
+    {
+      "date": "2026-08-27",
+      "closing_balance": 54202.0,
+      "forecast_t1": 54190.0,
+      "hibor_1m": 2.78821,
+      "hibor_on": 3.14,
+      "usd_hkd": 7.84,
+      "twi": 100.5
+    },
+    {
+      "date": "2026-08-28",
+      "closing_balance": 54190.0,
+      "forecast_t1": 54190.0,
+      "hibor_1m": 2.85,
+      "hibor_on": 3.25,
+      "usd_hkd": 7.84,
+      "twi": 100.6
+    },
+    {
+      "date": "2026-08-31",
+      "closing_balance": 54190.0,
+      "forecast_t1": 54190.0,
+      "hibor_1m": 2.85,
+      "hibor_on": 4.0,
+      "usd_hkd": 7.839,
+      "twi": 100.6
+    },
+    {
+      "date": "2026-09-01",
+      "closing_balance": 54190.0,
+      "forecast_t1": 54019.0,
+      "hibor_1m": 2.86399,
+      "hibor_on": 3.11,
+      "usd_hkd": 7.84,
+      "twi": 100.6
+    },
+    {
+      "date": "2026-09-02",
+      "closing_balance": 54019.0,
+      "forecast_t1": 54019.0,
+      "hibor_1m": 2.86256,
+      "hibor_on": 2.75,
+      "usd_hkd": 7.843,
+      "twi": 100.6
+    },
+    {
+      "date": "2026-09-03",
+      "closing_balance": 54019.0,
+      "forecast_t1": 54019.0,
+      "hibor_1m": 2.84339,
+      "hibor_on": 2.28,
+      "usd_hkd": 7.8420000000000005,
+      "twi": 100.4
+    },
+    {
+      "date": "2026-09-04",
+      "closing_balance": 54019.0,
+      "forecast_t1": 54019.0,
+      "hibor_1m": 2.84268,
+      "hibor_on": 2.05,
+      "usd_hkd": 7.8420000000000005,
+      "twi": 100.3
+    },
+    {
+      "date": "2026-09-07",
+      "closing_balance": 54019.0,
+      "forecast_t1": 54019.0,
+      "hibor_1m": 2.85476,
+      "hibor_on": 3.0,
+      "usd_hkd": 7.84,
+      "twi": 100.3
+    },
+    {
+      "date": "2026-09-08",
+      "closing_balance": 54019.0,
+      "forecast_t1": 54003.0,
+      "hibor_1m": 2.8922,
+      "hibor_on": 2.47,
+      "usd_hkd": 7.8420000000000005,
+      "twi": 100.2
+    },
+    {
+      "date": "2026-09-09",
+      "closing_balance": 54023.0,
+      "forecast_t1": 54003.0,
+      "hibor_1m": 2.88387,
+      "hibor_on": 2.15,
+      "usd_hkd": 7.843999999999999,
+      "twi": 100.1
+    },
+    {
+      "date": "2026-09-10",
+      "closing_balance": 54003.0,
+      "forecast_t1": 54003.0,
+      "hibor_1m": 2.8775,
+      "hibor_on": 2.12,
+      "usd_hkd": 7.843,
+      "twi": 100.1
+    },
+    {
+      "date": "2026-09-11",
+      "closing_balance": 54003.0,
+      "forecast_t1": 54003.0,
+      "hibor_1m": 2.87964,
+      "hibor_on": 2.1,
+      "usd_hkd": 7.843,
+      "twi": 100.3
+    },
+    {
+      "date": "2026-09-14",
+      "closing_balance": 54003.0,
+      "forecast_t1": 54003.0,
+      "hibor_1m": 2.88887,
+      "hibor_on": 2.15,
+      "usd_hkd": 7.843999999999999,
+      "twi": 100.3
+    },
+    {
+      "date": "2026-09-15",
+      "closing_balance": 54003.0,
+      "forecast_t1": 53975.0,
+      "hibor_1m": 2.91256,
+      "hibor_on": 2.11,
+      "usd_hkd": 7.845000000000001,
+      "twi": 100.4
+    },
+    {
+      "date": "2026-09-16",
+      "closing_balance": 56167.0,
+      "forecast_t1": 53975.0,
+      "hibor_1m": 2.95,
+      "hibor_on": 2.03,
+      "usd_hkd": 7.845000000000001,
+      "twi": 100.4
+    },
+    {
+      "date": "2026-09-17",
+      "closing_balance": 53975.0,
+      "forecast_t1": 53975.0,
+      "hibor_1m": 2.9,
+      "hibor_on": 2.02,
+      "usd_hkd": 7.846500000000001,
+      "twi": 100.5
+    },
+    {
+      "date": "2026-09-18",
+      "closing_balance": 53975.0,
+      "forecast_t1": 53975.0,
+      "hibor_1m": 2.86887,
+      "hibor_on": 2.03,
+      "usd_hkd": 7.846,
+      "twi": 100.4
+    },
+    {
+      "date": "2026-09-21",
+      "closing_balance": 53975.0,
+      "forecast_t1": 53975.0,
+      "hibor_1m": 2.86923,
+      "hibor_on": 1.96,
+      "usd_hkd": 7.846500000000001,
+      "twi": 100.4
+    },
+    {
+      "date": "2026-09-22",
+      "closing_balance": 53975.0,
+      "forecast_t1": 54156.0,
+      "hibor_1m": 2.84339,
+      "hibor_on": 2.0,
+      "usd_hkd": 7.845000000000001,
+      "twi": 100.4
+    },
+    {
+      "date": "2026-09-23",
+      "closing_balance": 54156.0,
+      "forecast_t1": 54156.0,
+      "hibor_1m": 2.88571,
+      "hibor_on": 2.25,
+      "usd_hkd": 7.845000000000001,
+      "twi": 100.5
+    },
+    {
+      "date": "2026-09-24",
+      "closing_balance": 54156.0,
+      "forecast_t1": 54156.0,
+      "hibor_1m": 2.95691,
+      "hibor_on": 2.54,
+      "usd_hkd": 7.845000000000001,
+      "twi": 100.7
+    },
+    {
+      "date": "2026-09-25",
+      "closing_balance": 54770.0,
+      "forecast_t1": 54156.0,
+      "hibor_1m": 2.99048,
+      "hibor_on": 2.6,
+      "usd_hkd": 7.8445,
+      "twi": 100.7
+    },
+    {
+      "date": "2026-09-28",
+      "closing_balance": 54156.0,
+      "forecast_t1": 54156.0,
+      "hibor_1m": 3.0175,
+      "hibor_on": 2.61,
+      "usd_hkd": 7.845000000000001,
+      "twi": 100.7
+    },
+    {
+      "date": "2026-09-29",
+      "closing_balance": 54196.0,
+      "forecast_t1": 54108.0,
+      "hibor_1m": 3.01607,
+      "hibor_on": 2.72,
+      "usd_hkd": 7.846500000000001,
+      "twi": 100.6
+    },
+    {
+      "date": "2026-09-30",
+      "closing_balance": 54108.0,
+      "forecast_t1": 54108.0,
+      "hibor_1m": 3.00518,
+      "hibor_on": 3.85,
+      "usd_hkd": 7.8469999999999995,
+      "twi": 100.5
+    },
+    {
+      "date": "2026-10-02",
+      "closing_balance": 54108.0,
+      "forecast_t1": 54108.0,
+      "hibor_1m": 2.96839,
+      "hibor_on": 2.63,
+      "usd_hkd": 7.8475,
+      "twi": 100.6
+    },
+    {
+      "date": "2026-10-05",
+      "closing_balance": 54108.0,
+      "forecast_t1": 54108.0,
+      "hibor_1m": 2.9422,
+      "hibor_on": 2.55,
+      "usd_hkd": 7.848000000000001,
+      "twi": 100.7
+    },
+    {
+      "date": "2026-10-06",
+      "closing_balance": 54108.0,
+      "forecast_t1": 54111.0,
+      "hibor_1m": 2.9,
+      "hibor_on": 2.17,
+      "usd_hkd": 7.849,
+      "twi": 100.5
+    },
+    {
+      "date": "2026-10-07",
+      "closing_balance": 54111.0,
+      "forecast_t1": 54111.0,
+      "hibor_1m": 2.83905,
+      "hibor_on": 1.86,
+      "usd_hkd": 7.849,
+      "twi": 100.5
+    },
+    {
+      "date": "2026-10-08",
+      "closing_balance": 54111.0,
+      "forecast_t1": 54111.0,
+      "hibor_1m": 2.76494,
+      "hibor_on": 2.0,
+      "usd_hkd": 7.849,
+      "twi": 100.5
+    },
+    {
+      "date": "2026-10-09",
+      "closing_balance": 55776.0,
+      "forecast_t1": 54111.0,
+      "hibor_1m": 2.75,
+      "hibor_on": 1.75,
+      "usd_hkd": 7.849,
+      "twi": 100.4
+    },
+    {
+      "date": "2026-10-12",
+      "closing_balance": 54111.0,
+      "forecast_t1": 54111.0,
+      "hibor_1m": 2.7581,
+      "hibor_on": 2.78,
+      "usd_hkd": 7.849,
+      "twi": 100.4
+    },
+    {
+      "date": "2026-10-13",
+      "closing_balance": 54111.0,
+      "forecast_t1": 54103.0,
+      "hibor_1m": 2.76327,
+      "hibor_on": 2.38,
+      "usd_hkd": 7.849,
+      "twi": 100.4
+    },
+    {
+      "date": "2026-10-14",
+      "closing_balance": 54143.0,
+      "forecast_t1": 54103.0,
+      "hibor_1m": 2.75,
+      "hibor_on": 2.25,
+      "usd_hkd": 7.849,
+      "twi": 100.4
+    },
+    {
+      "date": "2026-10-15",
+      "closing_balance": 54103.0,
+      "forecast_t1": 54103.0,
+      "hibor_1m": 2.73792,
+      "hibor_on": 2.14,
+      "usd_hkd": 7.849,
+      "twi": 100.4
+    },
+    {
+      "date": "2026-10-16",
+      "closing_balance": 54103.0,
+      "forecast_t1": 54103.0,
+      "hibor_1m": 2.7078,
+      "hibor_on": 2.13,
+      "usd_hkd": 7.849,
+      "twi": 100.3
+    },
+    {
+      "date": "2026-10-20",
+      "closing_balance": 54152.0,
+      "forecast_t1": 54125.0,
+      "hibor_1m": 2.70446,
+      "hibor_on": 2.16,
+      "usd_hkd": 7.849,
+      "twi": 100.2
+    },
+    {
+      "date": "2026-10-21",
+      "closing_balance": 54125.0,
+      "forecast_t1": 54125.0,
+      "hibor_1m": 2.67917,
+      "hibor_on": 2.24,
+      "usd_hkd": 7.849,
+      "twi": 100.2
+    },
+    {
+      "date": "2026-10-22",
+      "closing_balance": 54125.0,
+      "forecast_t1": 54125.0,
+      "hibor_1m": 2.745,
+      "hibor_on": 2.52,
+      "usd_hkd": 7.843999999999999,
+      "twi": 100.1
+    },
+    {
+      "date": "2026-10-23",
+      "closing_balance": 54125.0,
+      "forecast_t1": 54125.0,
+      "hibor_1m": 2.77893,
+      "hibor_on": 2.58,
+      "usd_hkd": 7.840999999999999,
+      "twi": 100.2
+    },
+    {
+      "date": "2026-10-26",
+      "closing_balance": 54125.0,
+      "forecast_t1": 54125.0,
+      "hibor_1m": 2.75,
+      "hibor_on": 2.33,
+      "usd_hkd": 7.845000000000001,
+      "twi": 100.1
+    },
+    {
+      "date": "2026-10-27",
+      "closing_balance": 54125.0,
+      "forecast_t1": 53999.0,
+      "hibor_1m": 2.7,
+      "hibor_on": 2.34,
+      "usd_hkd": 7.845000000000001,
+      "twi": 100.2
+    },
+    {
+      "date": "2026-10-28",
+      "closing_balance": 53999.0,
+      "forecast_t1": 53999.0,
+      "hibor_1m": 2.71351,
+      "hibor_on": 2.39,
+      "usd_hkd": 7.846,
+      "twi": 100.2
+    },
+    {
+      "date": "2026-10-29",
+      "closing_balance": 53999.0,
+      "forecast_t1": 53999.0,
+      "hibor_1m": 2.71494,
+      "hibor_on": 2.36,
+      "usd_hkd": 7.8469999999999995,
+      "twi": 100.1
+    },
+    {
+      "date": "2026-10-30",
+      "closing_balance": 53999.0,
+      "forecast_t1": 53999.0,
+      "hibor_1m": 2.70923,
+      "hibor_on": 2.65,
+      "usd_hkd": 7.846,
+      "twi": 100.0
+    },
+    {
+      "date": "2026-11-02",
+      "closing_balance": 53999.0,
+      "forecast_t1": 53999.0,
+      "hibor_1m": 2.6775,
+      "hibor_on": 2.32,
+      "usd_hkd": 7.846,
+      "twi": null
+    },
+    {
+      "date": "2026-11-03",
+      "closing_balance": 53999.0,
+      "forecast_t1": 54021.0,
+      "hibor_1m": 2.68,
+      "hibor_on": 2.12,
+      "usd_hkd": 7.846,
+      "twi": null
+    },
+    {
+      "date": "2026-11-04",
+      "closing_balance": 54021.0,
+      "forecast_t1": 54021.0,
+      "hibor_1m": 2.63982,
+      "hibor_on": 2.01,
+      "usd_hkd": 7.846,
+      "twi": null
+    },
+    {
+      "date": "2026-11-05",
+      "closing_balance": 54021.0,
+      "forecast_t1": 54021.0,
+      "hibor_1m": 2.57893,
+      "hibor_on": 2.0,
+      "usd_hkd": 7.846,
+      "twi": null
+    },
+    {
+      "date": "2026-11-06",
+      "closing_balance": 54021.0,
+      "forecast_t1": 54021.0,
+      "hibor_1m": 2.56113,
+      "hibor_on": 2.12,
+      "usd_hkd": 7.846,
+      "twi": null
+    },
+    {
+      "date": "2026-11-09",
+      "closing_balance": 55802.0,
+      "forecast_t1": 54021.0,
+      "hibor_1m": 2.59268,
+      "hibor_on": 2.35,
+      "usd_hkd": 7.846,
+      "twi": null
+    },
+    {
+      "date": "2026-11-10",
+      "closing_balance": 54021.0,
+      "forecast_t1": 54055.0,
+      "hibor_1m": 2.5872,
+      "hibor_on": 2.07,
+      "usd_hkd": 7.846,
+      "twi": null
+    },
+    {
+      "date": "2026-11-11",
+      "closing_balance": 56575.0,
+      "forecast_t1": 54055.0,
+      "hibor_1m": 2.59452,
+      "hibor_on": 3.03,
+      "usd_hkd": 7.846,
+      "twi": null
+    },
+    {
+      "date": "2026-11-12",
+      "closing_balance": 61710.0,
+      "forecast_t1": 54055.0,
+      "hibor_1m": 2.63863,
+      "hibor_on": 2.31,
+      "usd_hkd": 7.846,
+      "twi": null
+    },
+    {
+      "date": "2026-11-13",
+      "closing_balance": 54055.0,
+      "forecast_t1": 54055.0,
+      "hibor_1m": 2.67714,
+      "hibor_on": 2.29,
+      "usd_hkd": 7.846,
+      "twi": null
+    },
+    {
+      "date": "2026-11-16",
+      "closing_balance": 54055.0,
+      "forecast_t1": 54055.0,
+      "hibor_1m": 2.66327,
+      "hibor_on": 2.28,
+      "usd_hkd": 7.846,
+      "twi": null
+    },
+    {
+      "date": "2026-11-17",
+      "closing_balance": 54055.0,
+      "forecast_t1": 54186.0,
+      "hibor_1m": 2.68024,
+      "hibor_on": 2.25,
+      "usd_hkd": 7.846,
+      "twi": null
+    },
+    {
+      "date": "2026-11-18",
+      "closing_balance": 54186.0,
+      "forecast_t1": 54186.0,
+      "hibor_1m": 2.68,
+      "hibor_on": 2.2,
+      "usd_hkd": 7.846,
+      "twi": null
+    },
+    {
+      "date": "2026-11-19",
+      "closing_balance": 54186.0,
+      "forecast_t1": 54186.0,
+      "hibor_1m": 2.68,
+      "hibor_on": 2.29,
+      "usd_hkd": 7.846,
+      "twi": null
+    },
+    {
+      "date": "2026-11-20",
+      "closing_balance": 54186.0,
+      "forecast_t1": 54187.0,
+      "hibor_1m": 2.71167,
+      "hibor_on": 2.38,
+      "usd_hkd": 7.846,
+      "twi": null
+    },
+    {
+      "date": "2026-11-23",
+      "closing_balance": 54187.0,
+      "forecast_t1": 54203.0,
+      "hibor_1m": 2.77089,
+      "hibor_on": 2.51,
+      "usd_hkd": 7.846,
+      "twi": null
+    },
+    {
+      "date": "2026-11-24",
+      "closing_balance": 54203.0,
+      "forecast_t1": 54083.0,
+      "hibor_1m": 2.81566,
+      "hibor_on": 2.63,
+      "usd_hkd": 7.846,
+      "twi": null
+    },
+    {
+      "date": "2026-11-25",
+      "closing_balance": 54083.0,
+      "forecast_t1": 54112.0,
+      "hibor_1m": 2.87893,
+      "hibor_on": 2.44,
+      "usd_hkd": 7.846,
+      "twi": null
+    },
+    {
+      "date": "2026-11-26",
+      "closing_balance": 56112.0,
+      "forecast_t1": 54114.0,
+      "hibor_1m": 2.93506,
+      "hibor_on": 3.52,
+      "usd_hkd": 7.846,
+      "twi": null
+    },
+    {
+      "date": "2026-11-27",
+      "closing_balance": 54114.0,
+      "forecast_t1": 54114.0,
+      "hibor_1m": 3.13214,
+      "hibor_on": 3.6,
+      "usd_hkd": 7.846,
+      "twi": null
+    }
+  ]
+}
