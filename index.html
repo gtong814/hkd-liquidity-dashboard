@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>香港銀行體系總結餘與港滙監察</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-annotation@3.0.1/dist/chartjs-plugin-annotation.min.js"></script>
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen p-4 md:p-8 font-sans">
+  <div class="max-w-6xl mx-auto space-y-6">
+    <!-- Header -->
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-2 border-b border-slate-800 pb-4">
+      <div>
+        <h1 class="text-2xl md:text-3xl font-bold tracking-tight">香港銀行體系總結餘與港滙監察</h1>
+        <p class="text-slate-400 text-sm mt-1">數據來源：香港金融管理局 (HKMA Open API)｜聯繫匯率區間 7.75 – 7.85</p>
+      </div>
+      <div id="updated-at" class="text-xs text-slate-400">載入中...</div>
+    </div>
+
+    <!-- KPI Cards -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+      <div class="bg-slate-900 border border-slate-800 rounded-xl p-4">
+        <div class="text-xs text-slate-400">收市總結餘 (億港元)</div>
+        <div id="kpi-bal" class="text-2xl font-bold mt-1 text-sky-400">--</div>
+        <div id="kpi-bal-diff" class="text-xs mt-1 text-slate-400">--</div>
+      </div>
+
+      <div class="bg-slate-900 border border-slate-800 rounded-xl p-4">
+        <div class="text-xs text-slate-400">美元兌港元 (USD/HKD)</div>
+        <div id="kpi-fx" class="text-2xl font-bold mt-1 text-amber-400">--</div>
+        <div id="kpi-fx-status" class="text-xs mt-1 text-slate-400">--</div>
+      </div>
+
+      <div class="bg-slate-900 border border-slate-800 rounded-xl p-4">
+        <div class="text-xs text-slate-400">1 個月 HIBOR (%)</div>
+        <div id="kpi-hibor" class="text-2xl font-bold mt-1 text-emerald-400">--</div>
+        <div id="kpi-hibor-on" class="text-xs mt-1 text-slate-400">隔夜拆息：--</div>
+      </div>
+
+      <div class="bg-slate-900 border border-slate-800 rounded-xl p-4">
+        <div class="text-xs text-slate-400">T+1 預測總結餘 (億港元)</div>
+        <div id="kpi-t1" class="text-2xl font-bold mt-1 text-indigo-400">--</div>
+        <div id="kpi-date" class="text-xs mt-1 text-slate-400">最新數據日：--</div>
+      </div>
+    </div>
+
+    <!-- Chart Section -->
+    <div class="bg-slate-900 border border-slate-800 rounded-xl p-4 md:p-6">
+      <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+        <h2 class="text-lg font-semibold">總結餘 vs USD/HKD 雙軸走勢</h2>
+        <div class="inline-flex rounded-lg bg-slate-800 p-1 text-xs">
+          <button onclick="renderChart(30)" class="range-btn px-3 py-1 rounded-md hover:bg-slate-700" data-days="30">30日</button>
+          <button onclick="renderChart(90)" class="range-btn px-3 py-1 rounded-md bg-sky-600 text-white" data-days="90">90日</button>
+          <button onclick="renderChart(180)" class="range-btn px-3 py-1 rounded-md hover:bg-slate-700" data-days="180">180日</button>
+        </div>
+      </div>
+      <div class="relative h-80 md:h-96">
+        <canvas id="mainChart"></canvas>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    let allRecords = [];
+    let chartInstance = null;
+
+    async function init() {
+      try {
+        const res = await fetch('./data/dashboard_data.json');
+        const data = await res.json();
+        allRecords = data.records || [];
+        document.getElementById('updated-at').textContent = `最後更新：${data.updated_at_hkt}`;
+
+        if (allRecords.length > 0) {
+          updateKPIs(allRecords);
+          renderChart(90);
+        }
+      } catch (err) {
+        document.getElementById('updated-at').textContent = '無法載入數據，請先執行 GitHub Action 生成 JSON。';
+        console.error(err);
+      }
+    }
+
+    function updateKPIs(records) {
+      const latest = records[records.length - 1];
+      const prev = records.length > 1 ? records[records.length - 2] : latest;
+
+      // 總結餘（HKMA 原始單位為百萬，除以 100 轉為億）
+      const balBn = latest.closing_balance / 100;
+      const diffBn = (latest.closing_balance - prev.closing_balance) / 100;
+      document.getElementById('kpi-bal').textContent = `${balBn.toFixed(2)} 億`;
+      const diffEl = document.getElementById('kpi-bal-diff');
+      diffEl.textContent = `單日變動：${diffBn >= 0 ? '+' : ''}${diffBn.toFixed(2)} 億`;
+      diffEl.className = `text-xs mt-1 ${diffBn > 0 ? 'text-emerald-400' : diffBn < 0 ? 'text-rose-400' : 'text-slate-400'}`;
+
+      // 港滙 USD/HKD
+      const fx = latest.usd_hkd;
+      document.getElementById('kpi-fx').textContent = fx ? fx.toFixed(4) : '--';
+      const fxStatus = document.getElementById('kpi-fx-status');
+      if (fx) {
+        if (fx >= 7.845) {
+          fxStatus.textContent = '警戒：逼近 7.85 弱方兌換保證';
+          fxStatus.className = 'text-xs mt-1 text-rose-400 font-semibold';
+        } else if (fx <= 7.755) {
+          fxStatus.textContent = '警戒：逼近 7.75 強方兌換保證';
+          fxStatus.className = 'text-xs mt-1 text-emerald-400 font-semibold';
+        } else {
+          const distWeak = ((7.85 - fx) * 10000).toFixed(0);
+          fxStatus.textContent = `距離弱方保證 (7.85)：${distWeak} 點子`;
+        }
+      }
+
+      // HIBOR & T+1
+      document.getElementById('kpi-hibor').textContent = latest.hibor_1m ? `${latest.hibor_1m.toFixed(2)}%` : '--';
+      document.getElementById('kpi-hibor-on').textContent = `隔夜拆息：${latest.hibor_on ? latest.hibor_on.toFixed(2) + '%' : '--'}`;
+      document.getElementById('kpi-t1').textContent = latest.forecast_t1 ? `${(latest.forecast_t1 / 100).toFixed(2)} 億` : '--';
+      document.getElementById('kpi-date').textContent = `最新數據日：${latest.date}`;
+    }
+
+    function renderChart(days) {
+      document.querySelectorAll('.range-btn').forEach(btn => {
+        const active = Number(btn.dataset.days) === days;
+        btn.className = `range-btn px-3 py-1 rounded-md ${active ? 'bg-sky-600 text-white' : 'hover:bg-slate-700 text-slate-300'}`;
+      });
+
+      const slice = allRecords.slice(-days);
+      const labels = slice.map(r => r.date);
+      const balances = slice.map(r => +(r.closing_balance / 100).toFixed(2));
+      const fxRates = slice.map(r => r.usd_hkd);
+
+      if (chartInstance) chartInstance.destroy();
+
+      const ctx = document.getElementById('mainChart').getContext('2d');
+      chartInstance = new Chart(ctx, {
+        type: 'line',
+        data: {
+          labels,
+          datasets: [
+            {
+              label: '總結餘 (億港元)',
+              data: balances,
+              yAxisID: 'yBal',
+              borderColor: '#38bdf8',
+              backgroundColor: 'rgba(56, 189, 248, 0.15)',
+              fill: true,
+              tension: 0.2,
+              pointRadius: 1.5,
+            },
+            {
+              label: 'USD/HKD',
+              data: fxRates,
+              yAxisID: 'yFx',
+              borderColor: '#fbbf24',
+              backgroundColor: '#fbbf24',
+              borderWidth: 2,
+              tension: 0.1,
+              pointRadius: 1.5,
+            }
+          ]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          interaction: { mode: 'index', intersect: false },
+          plugins: {
+            legend: { labels: { color: '#cbd5e1' } },
+            annotation: {
+              annotations: {
+                weakSide: {
+                  type: 'line',
+                  yScaleID: 'yFx',
+                  yMin: 7.85,
+                  yMax: 7.85,
+                  borderColor: 'rgba(244, 63, 94, 0.8)',
+                  borderWidth: 1.5,
+                  borderDash: [6, 4],
+                  label: {
+                    display: true,
+                    content: '7.85 弱方保證',
+                    position: 'end',
+                    backgroundColor: 'rgba(244, 63, 94, 0.8)',
+                    font: { size: 10 }
+                  }
+                },
+                strongSide: {
+                  type: 'line',
+                  yScaleID: 'yFx',
+                  yMin: 7.75,
+                  yMax: 7.75,
+                  borderColor: 'rgba(16, 185, 129, 0.8)',
+                  borderWidth: 1.5,
+                  borderDash: [6, 4],
+                  label: {
+                    display: true,
+                    content: '7.75 強方保證',
+                    position: 'end',
+                    backgroundColor: 'rgba(16, 185, 129, 0.8)',
+                    font: { size: 10 }
+                  }
+                }
+              }
+            }
+          },
+          scales: {
+            x: { ticks: { color: '#94a3b8', maxTicksLimit: 10 }, grid: { color: 'rgba(51,65,85,0.3)' } },
+            yBal: {
+              type: 'linear',
+              position: 'left',
+              title: { display: true, text: '總結餘 (億港元)', color: '#38bdf8' },
+              ticks: { color: '#38bdf8' },
+              grid: { color: 'rgba(51,65,85,0.3)' }
+            },
+            yFx: {
+              type: 'linear',
+              position: 'right',
+              min: 7.74,
+              max: 7.86,
+              title: { display: true, text: 'USD/HKD', color: '#fbbf24' },
+              ticks: { color: '#fbbf24' },
+              grid: { drawOnChartArea: false }
+            }
+          }
+        }
+      });
+    }
+
+    init();
+  </script>
+</body>
+</html>
