@@ -1,15 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-08 08:19:55 HKT",
+  "updated_at_hkt": "2026-12-09 06:13:24 HKT",
   "records": [
-    {
-      "date": "2026-03-18",
-      "closing_balance": 53770.0,
-      "forecast_t1": 53770.0,
-      "hibor_1m": 2.07298,
-      "hibor_on": 1.12,
-      "usd_hkd": null,
-      "twi": null
-    },
     {
       "date": "2026-03-19",
       "closing_balance": 53770.0,
@@ -1618,6 +1609,15 @@
       "forecast_t1": 54036.0,
       "hibor_1m": 3.5431,
       "hibor_on": 2.66,
+      "usd_hkd": 7.8309999999999995,
+      "twi": null
+    },
+    {
+      "date": "2026-12-08",
+      "closing_balance": 54036.0,
+      "forecast_t1": 54065.0,
+      "hibor_1m": 3.56595,
+      "hibor_on": 2.75,
       "usd_hkd": 7.8309999999999995,
       "twi": null
     }
